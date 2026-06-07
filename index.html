@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="page">
+        <header class="hero">
+            <section>
+                <p class="smallInfo">JAVASCRIPT &#8545; PROJECT </p>
+                <h1>Interactive Student profile</h1>
+                <p class="text">Change content,style,and list items using real DOM events</p>
+                <button id="selectorsBtn">Show Selectors</button>
+            </section>
+        </header>
+
+        <section class="stdInfo">
+            <p class="selector_hint">.stdinfo</p>
+            <h2 id="stdName">Amina Rahimi
+                <small class="selector_hint">#stdName</small>
+            </h2>
+
+            <p>Grade:<span id="stdGrade">10</span>
+                <small class="selector_hint">#stdGrade</small>
+            </p>
+            <p>Status:<span class="status-active" id="stdStatus">Ready to Learn</span>
+                <small class="selector_hint">#stdStatus</small>
+            </p>
+
+        </section>
+
+
+        <section class="actions">
+            <h2>Profile Actions</h2>
+            <p class="selector_hint">.actions</p>
+            <button class="profileBtn" id="updName">Update Name
+                <small class="selector_hint">#updName</small></button>
+            <button class="profileBtn" id="updGrade">Update Grade
+                <small class="selector_hint">#updGrade</small></button>
+            <button class="profileBtn" id="updStatus">Update Status
+                <small class="selector_hint">#updStatus</small></button>
+            <button class="profileBtn" id="toggle">Toggle Highlight
+                <small class="selector_hint">#toggle</small></button>
+
+
+        </section>
+
+
+        <section class="subjects">
+            <h2>Subjects<small class=" selector_hint">.subjects</small></h2>
+
+            <label for="subjects">Add a new subject</label>
+            <div class="inputSub">
+                <input type="text" name="subject" id="subInput" placeholder="Type subject name,ex:History">
+                <p class="selector_hint ">#subInput</p>
+
+                <button id="addSubBtn">Add Subject
+                    <small class="selector_hint">#addSubBtn</small></button>
+            </div>
+
+            <ul class="subjList">
+                <li class="subject_item">
+                    <span>Mathematics
+                        <small class="selector_hint">.class_item</small></span>
+                    <button class="remove">Remove
+                        <small class="selector_hint">.remove</small></button>
+                </li>
+
+                <li class="subject_item">
+                    <span>English
+                        <small class="selector_hint">.class_item</small></span>
+                    <button class="remove">Remove
+                        <small class="selector_hint">.remove</small></button>
+                </li>
+
+                <li class="subject_item">
+                    <span>Computer Science
+                        <small class="selector_hint">.class_item</small></span>
+                    <button class="remove">Remove
+                        <small class="selector_hint">.remove</small>
+                    </button>
+
+                </li>
+
+            </ul>
+        </section>
+        </section>
+
+        <section class="mood">
+            <h2>Mood Tracker<p class=" selector_hint">.mood</p>
+            </h2>
+            <p class="text">Current mood:<span id="textValue"> focused</span>
+                <small class="selector_hint">.text</small>
+            </p>
+            <button class="moodBtn">Focused
+                <small class="selector_hint">.moodBtn</small></button>
+            <button class="moodBtn">Excited
+                <small class="selector_hint">.moodBtn</small></button>
+            <button class="moodBtn">Curious
+                <small class="selector_hint">.moodBtn</small></button>
+            <button class="moodBtn">Confident
+                <small class="selector_hint">.moodBtn</small></button>
+        </section>
+    </main>
+    <script src=" script.js"></script>
+</body>
+
+</html>
